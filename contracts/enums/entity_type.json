@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/entity_type.json",
+  "title": "EntityType",
+  "description": "Canonical entity type for EntityReference. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "camera",
+    "stream",
+    "frame",
+    "track",
+    "observation",
+    "event",
+    "incident",
+    "alert",
+    "zone",
+    "identity"
+  ]
+}

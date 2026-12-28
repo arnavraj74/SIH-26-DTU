@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/stream_status.json",
+  "title": "StreamStatus",
+  "description": "Stream connection status. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "active",
+    "paused",
+    "disconnected",
+    "error",
+    "retired"
+  ]
+}

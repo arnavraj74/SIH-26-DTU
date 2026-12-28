@@ -1,0 +1,5 @@
+[project]
+name = "sih-service-event-intelligence"
+version = "0.1.0"
+description = "Correlation and incident generation"
+dependencies = ["sih-shared"]

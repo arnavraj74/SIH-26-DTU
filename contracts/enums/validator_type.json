@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/validator_type.json",
+  "title": "ValidatorType",
+  "description": "Validation domain type. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "human",
+    "vehicle_anpr",
+    "identity",
+    "intrusion"
+  ]
+}

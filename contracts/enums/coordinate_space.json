@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/coordinate_space.json",
+  "title": "CoordinateSpace",
+  "description": "Spatial coordinate space (DR-029 LOCKED). Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "pixel_frame",
+    "normalized_frame",
+    "geographic"
+  ]
+}

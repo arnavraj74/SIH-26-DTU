@@ -1,0 +1,5 @@
+[project]
+name = "sih-service-identity"
+version = "0.1.0"
+description = "Face extraction and matching"
+dependencies = ["sih-shared"]

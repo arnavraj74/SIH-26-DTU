@@ -1,0 +1,5 @@
+[project]
+name = "sih-service-intrusion"
+version = "0.1.0"
+description = "Zone definition and spatial crossing rules"
+dependencies = ["sih-shared"]

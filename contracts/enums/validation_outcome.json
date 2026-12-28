@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/validation_outcome.json",
+  "title": "ValidationOutcome",
+  "description": "Validation assessment outcome. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "accepted",
+    "rejected",
+    "inconclusive",
+    "unavailable"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/lighting_condition.json",
+  "title": "LightingCondition",
+  "description": "Lighting/environment condition. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "day",
+    "night",
+    "dawn_dusk",
+    "unknown"
+  ]
+}

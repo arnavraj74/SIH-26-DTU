@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/track_entity_kind.json",
+  "title": "TrackEntityKind",
+  "description": "Kind of tracked entity. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "human",
+    "vehicle"
+  ]
+}

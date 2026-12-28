@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/alert_state.json",
+  "title": "AlertState",
+  "description": "Alert lifecycle state. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "new",
+    "delivered",
+    "delivery_failed",
+    "acknowledged",
+    "closed"
+  ]
+}

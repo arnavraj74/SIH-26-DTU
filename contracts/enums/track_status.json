@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/track_status.json",
+  "title": "TrackStatus",
+  "description": "Track lifecycle status. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "active",
+    "ended",
+    "lost"
+  ]
+}

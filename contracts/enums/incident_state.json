@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/incident_state.json",
+  "title": "IncidentState",
+  "description": "Incident lifecycle state. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "open",
+    "investigating",
+    "escalated",
+    "resolved",
+    "dismissed"
+  ]
+}

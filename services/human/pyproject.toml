@@ -1,0 +1,5 @@
+[project]
+name = "sih-service-human"
+version = "0.1.0"
+description = "Human detection and tracking"
+dependencies = ["sih-shared"]

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sih-shared"
+version = "0.1.0"
+description = "Shared domain models, interfaces, and utilities for the SIH project"
+dependencies = [
+    "pydantic>=2.0",
+    "uuid7>=0.1.0",
+    "sqlalchemy>=2.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["sih.shared"]

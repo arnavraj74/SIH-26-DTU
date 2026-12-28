@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/enhancement_status.json",
+  "title": "EnhancementStatus",
+  "description": "Frame enhancement status. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "not_attempted",
+    "applied",
+    "not_needed",
+    "failed"
+  ]
+}

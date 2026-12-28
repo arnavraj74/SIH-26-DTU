@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/event_state.json",
+  "title": "EventState",
+  "description": "Event lifecycle state. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "observed",
+    "validated",
+    "rejected",
+    "superseded"
+  ]
+}

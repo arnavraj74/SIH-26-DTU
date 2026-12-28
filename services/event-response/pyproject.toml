@@ -1,0 +1,5 @@
+[project]
+name = "sih-service-event-response"
+version = "0.1.0"
+description = "Alerting and notification dispatch"
+dependencies = ["sih-shared"]

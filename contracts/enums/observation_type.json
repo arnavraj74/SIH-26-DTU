@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/observation_type.json",
+  "title": "ObservationType",
+  "description": "Observation payload type. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "human",
+    "vehicle",
+    "plate",
+    "face"
+  ]
+}

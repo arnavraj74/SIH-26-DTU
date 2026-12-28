@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/evidence_type.json",
+  "title": "EvidenceType",
+  "description": "Evidence media/data type. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "frame",
+    "frame_range",
+    "video_segment",
+    "image_crop",
+    "metadata",
+    "detection_region"
+  ]
+}

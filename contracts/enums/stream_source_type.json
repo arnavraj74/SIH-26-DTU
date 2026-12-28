@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/stream_source_type.json",
+  "title": "StreamSourceType",
+  "description": "Video stream source type. Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "rtsp",
+    "ip_camera",
+    "recorded",
+    "simulated"
+  ]
+}

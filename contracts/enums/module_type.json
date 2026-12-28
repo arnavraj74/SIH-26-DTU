@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sih26187.internal/contracts/enums/module_type.json",
+  "title": "ModuleType",
+  "description": "Analytics/service module type (DR-036 PROVISIONAL). Closed within major schema version (DR-039 LOCKED).",
+  "type": "string",
+  "enum": [
+    "preprocessing",
+    "human_analytics",
+    "vehicle_analytics",
+    "identity_analytics",
+    "intrusion_analytics",
+    "validation",
+    "event_intelligence",
+    "event_response"
+  ]
+}
